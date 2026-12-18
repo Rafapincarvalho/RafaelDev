@@ -26,7 +26,6 @@
 <header class="nav" id="nav">
   <div class="nav__inner">
     <a href="#hero" class="nav__logo">
-      <span class="nav__logo-mark">RC</span>
       <span class="nav__logo-text">Rafael<span class="dot">.</span>dev</span>
     </a>
 
@@ -45,9 +44,6 @@
       <div class="lang-switch" id="langSwitch">
         <button class="lang-btn active" data-lang="pt" title="Português">PT</button>
         <button class="lang-btn" data-lang="en" title="English">EN</button>
-        <button class="lang-btn" data-lang="lgp" title="Língua Gestual Portuguesa">
-          <i class="fa-solid fa-hands"></i>
-        </button>
       </div>
 
       <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
@@ -146,7 +142,7 @@
   <div class="about">
     <div class="about__text">
       <p data-i18n="about.p1">Tenho formação em programação de sistemas informáticos, um CTeSP em proteção de dados e segurança, e estou a terminar o CTeSP em Design de Jogos Digitais no IPCA. Nos jogos aprendi a organizar sistemas que dependem uns dos outros. Uso a mesma forma de pensar em software de gestão: permissões, orçamentos, auditoria e bases de dados.</p>
-      <p data-i18n="about.p2">Procuro um estágio curricular de 840h como programador, a começar em fevereiro de 2027, em software de gestão, web ou jogos, com o objetivo de continuar na equipa. Sou surdo e comunico muito bem por escrito (email, Discord, Slack, Teams, Jira). Prefiro trabalho remoto, mas também posso ir a Braga ou ao Porto.</p>
+      <p data-i18n="about.p2">Procuro um estágio curricular de 840h como programador, a começar em fevereiro de 2027, em software de gestão, web ou jogos, com o objetivo de continuar na equipa. Sou surdo. Em português, comunico oralmente e por escrito; em inglês, só por escrito. Prefiro trabalho remoto, mas também posso ir a Braga ou ao Porto.</p>
     </div>
 
     <div class="about__highlights">
@@ -164,8 +160,8 @@
 
       <div class="highlight">
         <div class="highlight__icon"><i class="fa-solid fa-comments"></i></div>
-        <h3 data-i18n="about.h3">Comunicação escrita</h3>
-        <p data-i18n="about.h3desc">Explico decisões por escrito, de forma clara. Fica tudo registado.</p>
+        <h3 data-i18n="about.h3">Comunicação</h3>
+        <p data-i18n="about.h3desc">Em português, falo e escrevo. Em inglês, só por escrito. Explico as decisões de forma clara.</p>
       </div>
     </div>
   </div>
@@ -221,6 +217,7 @@
 
         <div class="project-card__links">
           <a class="btn btn--ghost btn--sm" href="#code" data-sample="validate"><i class="fa-solid fa-code"></i> <span data-i18n="projects.seecode">Ver código</span></a>
+          <button type="button" class="btn btn--ghost btn--sm shots-btn" data-shots="lpds"><i class="fa-regular fa-images"></i> <span data-i18n="projects.shots">Ver ecrãs</span></button>
           <span class="private-note"><i class="fa-solid fa-lock"></i> <span data-i18n="projects.private">Repositório privado, acesso a pedido</span></span>
         </div>
       </div>
@@ -261,6 +258,7 @@
 
         <div class="project-card__links">
           <a class="btn btn--ghost btn--sm" href="#code" data-sample="login"><i class="fa-solid fa-code"></i> <span data-i18n="projects.seecode">Ver código</span></a>
+          <button type="button" class="btn btn--ghost btn--sm shots-btn" data-shots="deafcord"><i class="fa-regular fa-images"></i> <span data-i18n="projects.shots">Ver ecrãs</span></button>
           <span class="private-note"><i class="fa-solid fa-lock"></i> <span data-i18n="projects.private">Repositório privado, acesso a pedido</span></span>
         </div>
       </div>
@@ -268,7 +266,7 @@
 
     <article class="project-card" data-cat="software">
       <div class="project-card__media">
-        <div class="media-art" aria-hidden="true"><i class="fa-solid fa-robot"></i><code>plan → dry run → approve</code></div>
+        <img src="assets/projects/gamestudioai.webp" alt="Interface do GameStudioAI" loading="lazy"/>
       </div>
 
       <div class="project-card__body">
@@ -279,7 +277,7 @@
 
         <h3>GameStudioAI</h3>
 
-        <p data-i18n="projects.gsai">Assistente de IA para criar jogos, que corre no próprio computador e se liga ao Blender e ao Unity.</p>
+        <p data-i18n="projects.gsai">Assistente de IA para criar jogos, que corre no próprio computador. Faz e testa pequenos jogos em Godot e liga-se ao Blender e ao Unity.</p>
 
         <div class="tech-row">
           <span class="tech"><i class="fa-brands fa-python"></i> Python</span>
@@ -298,46 +296,6 @@
         </div>
 
         <div class="project-card__links">
-          <span class="private-note"><i class="fa-solid fa-lock"></i> <span data-i18n="projects.private">Repositório privado, acesso a pedido</span></span>
-        </div>
-      </div>
-    </article>
-
-    <article class="project-card" data-cat="software">
-      <div class="project-card__media">
-        <div class="media-art media-art--b" aria-hidden="true"><i class="fa-solid fa-chart-line"></i><code>λ = exp(att − def + home)</code></div>
-      </div>
-
-      <div class="project-card__body">
-        <div class="project-card__meta">
-          <span class="tag" data-i18n="projects.tag.data">Análise de dados</span>
-          <span class="tag tag--accent">API + SQL</span>
-        </div>
-
-        <h3>SportPredict</h3>
-
-        <p data-i18n="projects.sport">Modelo estatístico de resultados de futebol e ténis, com importação de dados, API e relatórios. Projeto pessoal de análise de dados.</p>
-
-        <div class="tech-row">
-          <span class="tech"><i class="fa-brands fa-python"></i> Python</span>
-          <span class="tech"><i class="fa-solid fa-bolt"></i> FastAPI</span>
-          <span class="tech"><i class="fa-solid fa-table"></i> pandas</span>
-          <span class="tech"><i class="fa-solid fa-database"></i> SQL</span>
-          <span class="tech"><i class="fa-solid fa-vial"></i> <span data-i18n="projects.tag.t26">26 testes</span></span>
-        </div>
-
-        <div class="challenge">
-          <strong data-i18n="projects.challenge">Desafio resolvido:</strong>
-          <span data-i18n="projects.ch.sport">Avaliar sem batota: em cada data, o modelo só vê jogos anteriores, e as previsões guardadas não podem ser alteradas.</span>
-        </div>
-
-        <div class="challenge">
-          <strong data-i18n="projects.rolelabel">O meu papel:</strong>
-          <span data-i18n="projects.role.solo">Projeto individual.</span>
-        </div>
-
-        <div class="project-card__links">
-          <a class="btn btn--ghost btn--sm" href="#code" data-sample="sql"><i class="fa-solid fa-code"></i> <span data-i18n="projects.seecode">Ver código</span></a>
           <span class="private-note"><i class="fa-solid fa-lock"></i> <span data-i18n="projects.private">Repositório privado, acesso a pedido</span></span>
         </div>
       </div>
@@ -435,7 +393,52 @@
 
         <div class="project-card__links">
           <a class="btn btn--ghost btn--sm" href="#code" data-sample="settings"><i class="fa-solid fa-code"></i> <span data-i18n="projects.seecode">Ver código</span></a>
+          <button type="button" class="btn btn--ghost btn--sm shots-btn" data-shots="rackrush"><i class="fa-regular fa-images"></i> <span data-i18n="projects.shots">Ver ecrãs</span></button>
           <a class="btn btn--ghost btn--sm" href="https://github.com/Rafapincarvalho/rack-rush" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 9H40 -->
+    <article class="project-card" data-cat="games">
+      <div class="project-card__media">
+        <img src="assets/games/9h40.webp" alt="9h40" loading="lazy"/>
+        <div class="project-card__overlay">
+          <a href="#games" class="overlay-btn">
+            <i class="fa-solid fa-download"></i>
+            <span data-i18n="projects.download">Download abaixo</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card__body">
+        <div class="project-card__meta">
+          <span class="tag">Week Jam IPCA 2026</span>
+          <span class="tag tag--accent">1 <span data-i18n="projects.week">semana</span></span>
+        </div>
+
+        <h3>9h40</h3>
+
+        <p data-i18n="projects.9h40">Jogo 2D de resgate em Lisboa, na manhã do terramoto de 1755. Salvas e tratas os feridos, foges ao tsunami e usas as notas ganhas para reconstruir a cidade. Feito por uma equipa de 6 na Week Jam IPCA 2026.</p>
+
+        <div class="tech-row">
+          <span class="tech"><i class="fa-solid fa-hashtag"></i> C#</span>
+          <span class="tech"><i class="fa-brands fa-unity"></i> Unity</span>
+          <span class="tech"><i class="fa-solid fa-users"></i> Team of 6</span>
+        </div>
+
+        <div class="challenge">
+          <strong data-i18n="projects.challenge">Desafio resolvido:</strong>
+          <span data-i18n="projects.ch.9h40">Um jogo completo numa semana: cinco fases num único mapa, dois heróis que se jogam de forma diferente e três dificuldades com os valores todos numa só classe.</span>
+        </div>
+
+        <div class="challenge">
+          <strong data-i18n="projects.rolelabel">O meu papel:</strong>
+          <span data-i18n="projects.role.9h40">Programação, interface e testes, em conjunto com Afonso Magalhães.</span>
+        </div>
+
+        <div class="project-card__links">
+          <button type="button" class="btn btn--ghost btn--sm shots-btn" data-shots="9h40"><i class="fa-regular fa-images"></i> <span data-i18n="projects.shots">Ver ecrãs</span></button>
         </div>
       </div>
     </article>
@@ -563,6 +566,30 @@
       </div>
     </div>
   </div>
+
+  <div class="systems">
+    <h3 data-i18n="sys.title">Como os sistemas funcionam</h3>
+    <article class="system">
+      <h4 data-i18n="sys.lpds">Plataforma LPDS: o caminho de uma despesa</h4>
+      <ol class="flow">
+        <li><strong data-i18n="sys.l1">Registo</strong><span data-i18n="sys.l1d">O formulário confirma os valores e as datas.</span></li>
+        <li><strong data-i18n="sys.l2">Por validar</strong><span data-i18n="sys.l2d">Quem pode validar recebe um aviso.</span></li>
+        <li><strong data-i18n="sys.l3">Decisão</strong><span data-i18n="sys.l3d">Outra pessoa aprova ou rejeita.</span></li>
+        <li><strong data-i18n="sys.l4">Orçamento</strong><span data-i18n="sys.l4d">Só conta o que foi validado.</span></li>
+        <li><strong data-i18n="sys.l5">Auditoria</strong><span data-i18n="sys.l5d">Fica registado quem fez o quê e quando.</span></li>
+      </ol>
+    </article>
+    <article class="system">
+      <h4 data-i18n="sys.deaf">DeafCord: o caminho de uma videochamada</h4>
+      <ol class="flow">
+        <li><strong data-i18n="sys.d1">Login</strong><span data-i18n="sys.d1d">O servidor confirma quem és.</span></li>
+        <li><strong data-i18n="sys.d2">Entrada</strong><span data-i18n="sys.d2d">Só entra quem pertence à conversa.</span></li>
+        <li><strong data-i18n="sys.d3">Sala</strong><span data-i18n="sys.d3d">Até 8 pessoas, avisadas em tempo real.</span></li>
+        <li><strong data-i18n="sys.d4">Vídeo</strong><span data-i18n="sys.d4d">A imagem passa entre os participantes por WebRTC.</span></li>
+        <li><strong data-i18n="sys.d5">Falha de rede</strong><span data-i18n="sys.d5d">A ligação tenta recuperar sozinha.</span></li>
+      </ol>
+    </article>
+  </div>
 </section>
 
 <!-- ============ SKILLS ============ -->
@@ -603,7 +630,7 @@
       </div>
 
       <h3>Python</h3>
-      <p data-i18n="skills.python">Plataforma LPDS, GameStudioAI e SportPredict</p>
+      <p data-i18n="skills.python">Plataforma LPDS e GameStudioAI</p>
     </div>
 
     <div class="skill-card" data-cat="lang">
@@ -630,7 +657,7 @@
       </div>
 
       <h3>SQL</h3>
-      <p data-i18n="skills.sql">Consultas, restrições, índices e triggers</p>
+      <p data-i18n="skills.sql">Consultas, restrições e índices</p>
     </div>
 
     <div class="skill-card" data-cat="lang">
@@ -951,6 +978,47 @@
       </div>
     </article>
 
+    <!-- 9H40 -->
+    <article class="download-card">
+      <div class="download-card__media">
+        <img src="assets/games/9h40-cover.webp" alt="9h40" loading="lazy">
+      </div>
+
+      <div class="download-card__body">
+        <div class="download-card__top">
+          <div>
+            <span class="kicker mini">Game Jam · 2D Rescue</span>
+            <h3>9h40</h3>
+          </div>
+
+          <span class="status status--jam">
+            <i class="fa-solid fa-trophy"></i>
+            Game Jam
+          </span>
+        </div>
+
+        <p data-i18n="games.9h40.desc">Salva Lisboa no terramoto de 1755 e ajuda a reconstruí-la. Escolhe entre o Marquês de Pombal e D. Mariana Vitória e resgata o máximo de pessoas.</p>
+
+        <div class="tech-row">
+          <span class="tech"><i class="fa-solid fa-hashtag"></i> C#</span>
+          <span class="tech"><i class="fa-brands fa-unity"></i> Unity</span>
+          <span class="tech"><i class="fa-solid fa-users"></i> Team of 6</span>
+        </div>
+
+        <div class="download-card__actions">
+          <a class="btn btn--primary" href="https://rafapincarvalho.itch.io/9h40" target="_blank" rel="noopener">
+            <i class="fa-solid fa-download"></i>
+            <span data-i18n="games.download">Download no itch.io</span>
+          </a>
+
+          <a class="btn btn--ghost" href="https://rafapincarvalho.itch.io/9h40" target="_blank" rel="noopener">
+            <i class="fa-brands fa-itch-io"></i>
+            <span data-i18n="games.page">Ver página</span>
+          </a>
+        </div>
+      </div>
+    </article>
+
     <!-- DOCTOR -->
     <article class="download-card">
       <div class="download-card__media">
@@ -1121,7 +1189,7 @@
         </span>
         <span class="tag">
           <i class="fa-solid fa-medal"></i>
-          <span data-i18n="edu.honor">Aluno de Honra (3 anos)</span>
+          <span data-i18n="edu.honor">Aluno de Mérito (3 anos)</span>
         </span>
       </div>
     </div>
@@ -1145,7 +1213,7 @@
   <div class="section__head">
     <span class="kicker">08 — <span data-i18n="ct.kicker">Contacto</span></span>
     <h2 class="section__title" data-i18n="ct.title">Vamos construir algo juntos.</h2>
-    <p class="section__sub" data-i18n="ct.sub">Procuro estágio curricular de 840h (fev. 2027). Sou surdo — o email é a melhor forma de me contactar.</p>
+    <p class="section__sub" data-i18n="ct.sub">Procuro estágio curricular de 840h (fev. 2027). Sou surdo. Em português, também comunico oralmente; para o primeiro contacto, o email é o melhor.</p>
   </div>
 
   <div class="contact__grid">
@@ -1233,61 +1301,51 @@
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
   <div class="footer__inner">
-    <div class="footer__col">
-      <div class="nav__logo">
-        <span class="nav__logo-mark">RC</span>
-        <span class="nav__logo-text">Rafael<span class="dot">.</span>dev</span>
+    <div class="footer__lead">
+      <p class="footer__name">Rafael Carvalho</p>
+      <p class="footer__cta" data-i18n="ft.cta">Procuro estágio de 840h a partir de fevereiro de 2027.</p>
+      <div class="footer__actions">
+        <a class="btn btn--primary" href="mailto:carvapinto@gmail.com"><i class="fa-solid fa-envelope"></i> <span data-i18n="ft.mail">Enviar email</span></a>
+        <div class="footer__social">
+          <a href="https://www.linkedin.com/in/rafaelcarvalho2005/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/Rafapincarvalho" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://rafapincarvalho.itch.io" target="_blank" rel="noopener" aria-label="itch.io" title="itch.io"><i class="fa-brands fa-itch-io"></i></a>
+          <a href="https://www.instagram.com/rafapincarvalho" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
       </div>
-      <p data-i18n="ft.tag">Programador júnior · Software, web e jogos · Braga, Portugal</p>
     </div>
 
-    <div class="footer__col">
-      <h4 data-i18n="ft.quick">Links Rápidos</h4>
-      <a href="#about" data-i18n="nav.about">Sobre</a>
-      <a href="#projects" data-i18n="nav.projects">Projetos</a>
-      <a href="#code" data-i18n="nav.code">Código</a>
-      <a href="#skills" data-i18n="nav.skills">Skills</a>
-      <a href="#games" data-i18n="nav.games">Jogos</a>
-    </div>
+    <nav class="footer__nav" aria-labelledby="footerNav">
+      <h4 id="footerNav" data-i18n="ft.quick">Navegar</h4>
+      <div class="footer__links">
+        <a href="#about" data-i18n="nav.about">Sobre</a>
+        <a href="#projects" data-i18n="nav.projects">Projetos</a>
+        <a href="#code" data-i18n="nav.code">Código</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#games" data-i18n="nav.games">Jogos</a>
+        <a href="#experience" data-i18n="nav.experience">Experiência</a>
+        <a href="#education" data-i18n="nav.education">Educação</a>
+        <a href="#contact" data-i18n="nav.contact">Contacto</a>
+      </div>
+    </nav>
 
-    <div class="footer__col">
+    <div class="footer__files">
       <h4>CV</h4>
-      <a href="assets/cv/Rafael_Carvalho_CV_Software_PT.pdf" download>
-        <i class="fa-solid fa-file-pdf"></i> <span data-i18n="cv.software">CV software</span> — PT
-      </a>
-      <a href="assets/cv/Rafael_Carvalho_CV_Software_EN.pdf" download>
-        <i class="fa-solid fa-file-pdf"></i> <span data-i18n="cv.software">CV software</span> — EN
-      </a>
-      <a href="assets/cv/Rafael_Carvalho_CV_PT.pdf" download>
-        <i class="fa-solid fa-file-pdf"></i> <span data-i18n="cv.games">CV jogos</span> — PT
-      </a>
-      <a href="assets/cv/Rafael_Carvalho_CV_EN.pdf" download>
-        <i class="fa-solid fa-file-pdf"></i> <span data-i18n="cv.games">CV jogos</span> — EN
-      </a>
-    </div>
-
-    <div class="footer__col">
-      <h4 data-i18n="ft.connect">Conecta</h4>
-      <a href="mailto:carvapinto@gmail.com">
-        <i class="fa-solid fa-envelope"></i> carvapinto@gmail.com
-      </a>
-      <a href="https://www.linkedin.com/in/rafaelcarvalho2005/" target="_blank" rel="noopener">
-        <i class="fa-brands fa-linkedin-in"></i> linkedin/rafaelcarvalho2005
-      </a>
-      <a href="https://www.instagram.com/rafapincarvalho" target="_blank" rel="noopener">
-        <i class="fa-brands fa-instagram"></i> @rafapincarvalho
-      </a>
-      <a href="https://rafapincarvalho.itch.io" target="_blank" rel="noopener">
-        <i class="fa-brands fa-itch-io"></i> rafapincarvalho
-      </a>
-      <a href="https://github.com/Rafapincarvalho" target="_blank" rel="noopener">
-        <i class="fa-brands fa-github"></i> Rafapincarvalho
-      </a>
+      <p class="footer__cv"><span data-i18n="cv.software">CV software</span>
+          <a href="assets/cv/Rafael_Carvalho_CV_Software_PT.pdf" download aria-label="CV software, português">PT</a>
+          <a href="assets/cv/Rafael_Carvalho_CV_Software_EN.pdf" download aria-label="CV software, inglês">EN</a>
+      </p>
+      <p class="footer__cv"><span data-i18n="cv.games">CV jogos</span>
+          <a href="assets/cv/Rafael_Carvalho_CV_PT.pdf" download aria-label="CV jogos, português">PT</a>
+          <a href="assets/cv/Rafael_Carvalho_CV_EN.pdf" download aria-label="CV jogos, inglês">EN</a>
+      </p>
     </div>
   </div>
 
   <div class="footer__bottom">
-    <span>© <span id="year"></span> Rafael Carvalho · <span data-i18n="ft.made">Feito em HTML, CSS e JavaScript, sem frameworks</span></span>
+    <span>© <span id="year"></span> Rafael Carvalho · Braga, Portugal</span>
+    <span data-i18n="ft.made">Feito em HTML, CSS e JavaScript, sem frameworks</span>
+    <a href="#hero"><span data-i18n="ft.top">Voltar ao topo</span> <i class="fa-solid fa-arrow-up"></i></a>
   </div>
 </footer>
 
@@ -1299,8 +1357,22 @@
   </div>
 </div>
 
+<dialog class="shots" id="shots" aria-labelledby="shotsTitle">
+  <div class="shots__bar">
+    <h3 id="shotsTitle"></h3>
+    <button type="button" id="shotsClose" aria-label="Fechar">&times;</button>
+  </div>
+  <img id="shotsImg" alt="">
+  <div class="shots__bar">
+    <button type="button" id="shotsPrev" aria-label="Anterior"><i class="fa-solid fa-arrow-left"></i></button>
+    <p id="shotsText" aria-live="polite"></p>
+    <button type="button" id="shotsNext" aria-label="Seguinte"><i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+</dialog>
+
 <script src="i18n.js"></script>
 <script src="code-samples.js"></script>
+<script src="gallery.js"></script>
 <script src="app.js"></script>
 
 </body>

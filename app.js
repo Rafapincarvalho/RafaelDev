@@ -20,12 +20,12 @@
   // ---------- I18N ----------
   const langSwitch = document.getElementById('langSwitch');
   const langButtons = langSwitch ? langSwitch.querySelectorAll('.lang-btn') : [];
-  let currentLang = localStorage.getItem('rc-lang') || 'pt';
+  let currentLang = localStorage.getItem('rc-lang') === 'en' ? 'en' : 'pt';
 
   function applyLang(lang) {
     currentLang = lang;
 
-    document.documentElement.setAttribute('lang', lang === 'lgp' ? 'pt' : lang);
+    document.documentElement.setAttribute('lang', lang);
 
     const dict = window.I18N && window.I18N[lang] ? window.I18N[lang] : window.I18N.pt;
 
@@ -40,32 +40,6 @@
     langButtons.forEach(btn => {
       btn.classList.toggle('active', btn.dataset.lang === lang);
     });
-
-    const existing = document.getElementById('lgpBanner');
-
-    if (lang === 'lgp') {
-      if (!existing) {
-        const banner = document.createElement('div');
-        banner.id = 'lgpBanner';
-        banner.innerHTML = `
-          <i class="fa-solid fa-hands"></i>
-          <strong>Modo LGP ativo</strong>
-          <span>— Conteúdo simplificado em Português. Vídeos em Língua Gestual Portuguesa em breve.</span>
-          <button id="lgpClose" aria-label="Fechar">
-            <i class="fa-solid fa-xmark"></i>
-          </button>
-        `;
-
-        document.body.appendChild(banner);
-
-        const closeBtn = document.getElementById('lgpClose');
-        if (closeBtn) {
-          closeBtn.addEventListener('click', () => banner.remove());
-        }
-      }
-    } else if (existing) {
-      existing.remove();
-    }
 
     localStorage.setItem('rc-lang', lang);
   }
@@ -185,9 +159,8 @@
     python: 'def return if elif else for in and or not is None True False import from class with as',
     js: 'const let return if else async await new throw function',
     csharp: 'public private class interface void bool float int string return if foreach for in new null true false continue using',
-    sql: 'create table or replace function returns trigger language as begin raise exception end before update delete on for each row execute primary key not null check in unique text int bigserial'
   };
-  const COMMENT = { python: '#.*', js: '//.*', csharp: '//.*', sql: '--.*' };
+  const COMMENT = { python: '#.*', js: '//.*', csharp: '//.*' };
 
   // Marca comentários, textos, números e palavras-chave; devolve nós DOM (sem innerHTML).
   function highlight(code, lang) {
@@ -379,6 +352,42 @@
     document.getElementById('videoClose').addEventListener('click', closeVideo);
     vModal.addEventListener('click', e => { if (e.target === vModal) closeVideo(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !vModal.hidden) closeVideo(); });
+  }
+
+  // ---------- Screens gallery ----------
+  const shots = document.getElementById('shots');
+  let gallery = null;
+  let shotIndex = 0;
+
+  function showShot(index) {
+    const { title, items } = gallery;
+    shotIndex = (index + items.length) % items.length;
+    const item = items[shotIndex];
+    const text = item[currentLang];
+
+    byId('shotsTitle').textContent = title;
+    byId('shotsImg').src = item.src;
+    byId('shotsImg').alt = text;
+    byId('shotsText').textContent = `${shotIndex + 1}/${items.length} · ${text}`;
+  }
+
+  if (shots) {
+    document.querySelectorAll('[data-shots]').forEach(button => {
+      button.addEventListener('click', () => {
+        gallery = window.GALLERIES[button.dataset.shots];
+        showShot(0);
+        shots.showModal();
+      });
+    });
+
+    byId('shotsPrev').addEventListener('click', () => showShot(shotIndex - 1));
+    byId('shotsNext').addEventListener('click', () => showShot(shotIndex + 1));
+    byId('shotsClose').addEventListener('click', () => shots.close());
+    shots.addEventListener('click', e => { if (e.target === shots) shots.close(); });
+    shots.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') showShot(shotIndex - 1);
+      if (e.key === 'ArrowRight') showShot(shotIndex + 1);
+    });
   }
 
   // ---------- Year ----------
